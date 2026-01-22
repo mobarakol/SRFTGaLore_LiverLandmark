@@ -15,8 +15,10 @@ This project uses the our proposed **LLSD dataset** and **L3D dataset** introduc
 
 > *Pei, Jialun, et al. "Depth-Driven Geometric Prompt Learning for Laparoscopic Liver Landmark Detection." MICCAI 2024.*
 
-The dataset is publicly available via the [D2GPLand GitHub repository](https://github.com/PJLallen/D2GPLand).  
+The L3D dataset is publicly available via the [D2GPLand GitHub repository](https://github.com/PJLallen/D2GPLand).  
 All rights belong to the original authors.
+
+The LLSD dataset is publicly available at https://rdr.ucl.ac.uk/articles/dataset/LLSD/31096477. 
 
 ##  Key Components and Novelty
 
