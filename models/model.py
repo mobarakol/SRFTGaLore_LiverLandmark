@@ -7,8 +7,8 @@ import torchvision.transforms as T
 from torch import nn, Tensor
 from models.context_modules import get_context_module
 from models.model_utils import ConvBNAct, Swish, Hswish, SqueezeAndExcitation
-from models.decoder_v15 import Decoder
-from utils.galore_v3 import GaLoreAdamW
+from models.decoder import Decoder
+from utils.galore import GaLoreAdamW
 from segment_anything import sam_model_registry
 
 # DA2 imports
